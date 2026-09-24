@@ -1,0 +1,20 @@
+[
+    {
+        "experiment_id": "EXP-001",
+        "model_name": "Logistic Regression",
+        "dataset_name": "Student Performance",
+        "accuracy": 0.84
+    },
+    {
+        "experiment_id": "EXP-002",
+        "model_name": "Decision Tree",
+        "dataset_name": "Student Performance",
+        "accuracy": 0.88
+    },
+    {
+        "experiment_id": "EXP-003",
+        "model_name": "k-Nearest Neighbors",
+        "dataset_name": "Student Performance",
+        "accuracy": 0.91
+    }
+]

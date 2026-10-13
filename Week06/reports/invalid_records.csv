@@ -1,0 +1,3 @@
+student_id,name,program,city,attendance,assignment,midterm,final,admission_date
+1004,Ayesha Noor,BSCS,Rawalpindi,110.0,86.0,75.0,90.0,2025-01-09
+1009,Bilal Ahmed,BSCS,Islamabad,-5.0,55.0,42.0,49.0,2025-04-09

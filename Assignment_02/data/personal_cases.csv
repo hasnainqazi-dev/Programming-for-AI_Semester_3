@@ -1,0 +1,7 @@
+patient_id,age,heart_rate,department
+T001,0,30,Gen Med
+T002,,80,Cardio
+T003,abc,100, General-Med
+T004,130,250,Neurology
+T005,40,,Orthopedics
+T006,60,90,General Medicine

@@ -1,4 +1,2 @@
 student_id,column,original_value,decision,reason
 1003,whole row,exact duplicate,Keep first occurrence,All column values match; one redundant row removed
-1004,attendance,110.0,Replace with missing value,Outside the valid range 0–100
-1009,attendance,-5.0,Replace with missing value,Outside the valid range 0–100

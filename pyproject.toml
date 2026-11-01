@@ -8,6 +8,7 @@ dependencies = [
     "ipykernel>=7.4.0",
     "matplotlib>=3.11.2",
     "pandas",
+    "scikit-learn>=1.9.1",
 ]
 
 [project.scripts]

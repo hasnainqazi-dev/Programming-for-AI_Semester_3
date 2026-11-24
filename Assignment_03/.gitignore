@@ -1,4 +1,6 @@
+# raw data (large, re-downloadable from UCI)
 data/raw/
-data/interim/
 __pycache__/
 .ipynb_checkpoints/
+.venv/
+*.pyc

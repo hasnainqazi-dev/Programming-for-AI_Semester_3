@@ -1,0 +1,6 @@
+stakeholder,role,need,influence
+Marketing manager,Decides who is contacted,"Needs a ranked, explainable list within budget",High
+Finance / budget owner,Pays for contacts,"GBP 2 per contact, total cap GBP 400",High
+Customers,Receive the contact,Should not be over-contacted; privacy of CustomerID,Medium
+Data protection / compliance,Oversees use of customer data,"Only transaction data, no personal details used",Medium
+Course instructor,Assesses the work,"Reproducible, honest, no leakage",High

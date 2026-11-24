@@ -1,0 +1,5 @@
+cluster,customers,recency_median,frequency_median,monetary_median,monetary_total
+0,442,16.0,2.0,531.8,287892.8
+1,459,15.0,8.0,2897.3,2541555.1
+2,1256,150.0,1.0,229.0,329165.6
+3,829,76.0,3.0,918.3,1045829.7

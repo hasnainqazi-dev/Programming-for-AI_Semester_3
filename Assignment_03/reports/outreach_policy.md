@@ -1,8 +1,10 @@
-# Outreach Policy
+# Outreach Policy (Hasnain Qazi, 82739)
 
-1. **Who:** contact the 200 customers on `contact_list_september_final.csv`.
-2. **Budget:** GBP 2 per contact, total GBP 400 (cap GBP 400).
-3. **How the list is built:** customers are grouped into 4 RFM segments; each segment gets contacts in proportion to its share of past spending; inside a segment the most recently active, most frequent buyers come first.
-4. **Do not over-contact:** one contact per customer per month; remove anyone who opts out.
-5. **Interpretation limit:** the evaluation shows what these customers did in September, not what the contact caused. A holdout group is needed to measure uplift.
-6. **Refresh:** rebuild features and the list each month with the same code and frozen settings; review the segment profiles for drift.
+1. **Recommendation:** use the highest-Monetary baseline list (`baseline_list_september_final.csv`) for the next round. In both August and September it had a higher repeat rate and spend coverage than the cluster policy, at the same cost.
+2. **Size and cost:** B = min(200, floor(0.10 x N)) = 200 customers at GBP 2 each = GBP 400 (limit GBP 400).
+3. **Ranking:** highest past Monetary first; CustomerID breaks exact ties. Each customer has a written reason.
+4. **Segments:** the 4 RFM segments (log1p, K-Means) describe the customer base. They are not used to choose the list.
+5. **Customers:** one contact per customer per round; remove anyone who opts out; only transaction data is used.
+6. **Limit:** later purchases show association, not the effect of contact. No response or profit figures are claimed.
+7. **Next step:** a small pilot with a random holdout group to measure the real effect of contacting.
+8. **Refresh:** rebuild features each month with the same code and frozen settings; re-check segment profiles for drift.

@@ -1,10 +1,9 @@
 # Assumptions
-
-1. Only UK customers are in scope, because the contact budget and prices are in GBP.
-2. A customer is anyone with a valid CustomerID and at least one clean purchase before the cutoff.
-3. Frequency counts distinct invoices, not lines, so a large basket counts once.
-4. Recency is measured between calendar dates (time of day ignored).
-5. Cancellations are not netted off purchases; cancelled invoices are excluded entirely (conservative, documented in audit.csv).
-6. A repeat purchase means at least one clean purchase invoice inside the evaluation window.
-7. The data are a historical sample; results describe association, not the causal effect of contacting someone.
-8. The file was not modified after download; its SHA256 is stored in the audit and the selection record.
+1. Only UK customers are in scope.
+2. Monetary = total valid positive purchases (GBP); not profit, not net of returns.
+3. Frequency = distinct purchase invoices.
+4. Recency = calendar days from last purchase date to the cutoff.
+5. Non-merchandise codes (postage, fees, manual lines) are not products.
+6. Repeat purchaser = at least one valid invoice in the month after the cutoff.
+7. CustomerID is used only for identity and tie-breaking.
+8. Results show association, not the effect of contacting a customer.

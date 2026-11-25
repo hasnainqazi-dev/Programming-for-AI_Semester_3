@@ -1,6 +1,6 @@
-stakeholder,role,need,influence
-Marketing manager,Decides who is contacted,"Needs a ranked, explainable list within budget",High
-Finance / budget owner,Pays for contacts,"GBP 2 per contact, total cap GBP 400",High
-Customers,Receive the contact,Should not be over-contacted; privacy of CustomerID,Medium
-Data protection / compliance,Oversees use of customer data,"Only transaction data, no personal details used",Medium
-Course instructor,Assesses the work,"Reproducible, honest, no leakage",High
+Stakeholder,What they want,Possible conflict
+Sales team,Contact the customers who spend the most,Wants more contacts; may ignore smaller customers
+Account managers,Include customers with different buying patterns,Diversity may cost some high spenders
+Finance,"Clear limit: £2 per contact, £400 total, and a comparison with a simple rule",Will reject a plan that is costly or hard to justify
+Customers,"Relevant contact, not too often; personal data kept safe",Too much targeting annoys them
+Management,A recommendation they can understand and repeat,"Needs honest evidence, not just a nice chart"

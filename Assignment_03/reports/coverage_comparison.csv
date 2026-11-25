@@ -1,0 +1,5 @@
+window,policy,contacts,cost_gbp,repeat_purchase_rate_pct,value_per_selected_gbp,spending_coverage_pct,selected_per_cluster,all_eligible_repeat_rate_pct
+August (development),Cluster policy,200,400.0,53.5,532.281,24.332233376252635,"Lapsed one-time: 17, High-value loyal: 116, Mid-value regular: 53, Recent low-spend: 14",24.323374340949034
+August (development),Highest-Monetary baseline,200,400.0,73.5,1132.2772,51.75994085268848,all: 200,24.323374340949034
+September (final),Cluster policy,200,400.0,54.0,899.7851499999998,27.51317240094001,"Recent low-spend: 14, High-value loyal: 121, Lapsed one-time: 15, Mid-value regular: 50",28.935030140656398
+September (final),Highest-Monetary baseline,200,400.0,74.0,1688.4249,51.62779732443896,all: 200,28.935030140656398

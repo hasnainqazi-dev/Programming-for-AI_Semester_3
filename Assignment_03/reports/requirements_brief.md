@@ -1,15 +1,15 @@
-# Requirements Brief
+# Requirements Brief (Hasnain Qazi, 82739)
 
-**Business question:** Which customers should the marketing team contact next month, given a limited budget?
+**Decision question:** Does K-Means grouping help choose a better contact list than picking the top past spenders?
 
-**Deliverable:** A segmentation of UK customers (RFM + K-Means) and a ranked contact list.
+**Eligible customers:** UK customers with a CustomerID and at least one valid purchase (Quantity > 0, UnitPrice > 0, invoice not starting with C) before the cutoff.
 
-**Constraints**
-- Cost: GBP 2 per contact, total cap GBP 400.
-- Contacts: B = min(200, floor(0.10 x eligible customers)).
-- Leakage control: features use only transactions before the cutoff; outcomes come only from the window after it.
-- Final assessment (September 2011) is run once, after the configuration is frozen and recorded.
+**Objective:** choose B = min(200, floor(0.10 x N)) customers. Main measure: next-month repeat purchase rate. Coverage measure: share of all eligible customers' next-month spend captured by the list. Also report spend per selected customer, customers per cluster and cost.
 
-**Success measures:** repeat purchase rate of the selected group, value per selected customer, spending coverage, cluster counts, cost - compared with a highest-Monetary baseline.
+**Constraints:** GBP 2 per contact, total at most GBP 400; list is deterministic, ranked, unique, with a reason for each customer.
 
-**Out of scope:** causal claims, campaign design, individual-level prediction.
+**Time order:** development = features before 2011-08-01, outcomes in August 2011; final = features before 2011-09-01, outcomes in September 2011. Procedure fixed before September is examined.
+
+**Acceptance:** no future data in features; scaling before K-Means; raw vs log1p and k = 2..6 compared; fair baseline; honest recommendation even if clustering loses.
+
+**Out of scope:** causal claims, profit, campaign design, non-UK customers.

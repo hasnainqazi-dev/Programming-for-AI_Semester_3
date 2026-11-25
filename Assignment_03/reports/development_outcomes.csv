@@ -1,3 +1,3 @@
-policy,contacts,cost_gbp,repeat_purchase_rate_pct,value_per_selected_gbp,spending_coverage_pct,cluster_counts,all_customers_repeat_rate_pct,all_customers_value_gbp
-Cluster policy,200,400.0,53.5,532.28,24.33,"{0: 17, 1: 116, 2: 53, 3: 14}",24.32,153.78
-Highest-Monetary baseline,200,400.0,73.5,1132.28,51.76,{-1: 200},24.32,153.78
+policy,contacts,cost_gbp,repeat_purchase_rate_pct,value_per_selected_gbp,spending_coverage_pct,cluster_counts,all_eligible_repeat_rate_pct,all_eligible_value_gbp
+Cluster policy,200,400.0,53.5,532.281,24.332233376252635,"{0: 17, 1: 116, 2: 53, 3: 14}",24.323374340949034,153.7824288224956
+Highest-Monetary baseline,200,400.0,73.5,1132.2772,51.75994085268848,{-1: 200},24.323374340949034,153.7824288224956

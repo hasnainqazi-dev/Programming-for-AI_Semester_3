@@ -10,12 +10,13 @@ Builds RFM features (Recency, Frequency, Monetary) from UK purchase history, seg
 ## Folder layout
 ```
 Assignment_03/
-  Assignment_03_Customer_Segmentation.ipynb   main notebook (Parts A-E, all outputs saved)
+  Assignment_03_Customer_Segmentation.ipynb   main notebook (A1-A5, B1-B7, C1-C5, D1-D4, E1-E6 + own-words answers; outputs saved)
   Assignment_03_Report.pdf                    written report with 1-page management summary
   data/raw/Online Retail.xlsx                 raw file (not committed, see .gitignore)
   data/processed/                             clean purchase lines, RFM tables
   figures/                                    skew, silhouette/inertia, PCA plots
-  reports/                                    audit, dictionary, decision log, selection record, outcomes, contact lists
+  reports/                                    audit, cancellations audit, dictionary, decision log, shortlist profiles,
+                                              selection record, outcomes, coverage comparison, contact lists
   models/customer_segmentation_bundle.joblib  scaler + K-Means + schema + versions
   requirements.txt, .gitignore, README.md
 ```
@@ -23,7 +24,7 @@ Assignment_03/
 ## How to run
 1. Put `Online Retail.xlsx` in `data/raw/`.
 2. `pip install -r requirements.txt`
-3. Open the notebook in `Assignment_03/` and choose **Restart & Run All** (about 1 to 2 minutes), or:
+3. Open the notebook in `Assignment_03/` and choose **Restart & Run All** (about 1 minute), or:
    `jupyter nbconvert --to notebook --execute --inplace Assignment_03_Customer_Segmentation.ipynb`
 
 Seed 42 everywhere; results are repeatable. Raw file SHA256: `43465a06f2ccf7c8b5bd2892bc7defb52f97487934fe93b16ae4c3936424676d`.
@@ -41,10 +42,10 @@ Seed 42 everywhere; results are repeatable. Raw file SHA256: `43465a06f2ccf7c8b5
 | September spending coverage: cluster policy / baseline | 27.5% / 51.6% |
 | Cost | GBP 400 (200 contacts) |
 
-**Honest finding:** the simple highest-Monetary baseline beat my cluster-quota policy in both windows. The segments describe the customer base well, but past spend alone ranks next-month buyers better. See the notebook (Part E1) and the report.
+**Honest finding:** the simple highest-Monetary baseline beat my cluster-quota policy in both windows. The segments describe the customer base well, but past spend alone ranks next-month buyers better. Recommendation: use the baseline list and run a small pilot with a random holdout before using clusters. See notebook Part D4 and the report.
 
 ## Important notes
 * **Selection record:** `reports/selection_record.md` freezes the settings before the September evaluation. Commit it to git before the final assessment.
 * Recency uses calendar dates (a timestamp `.dt.days` would be off by one).
 * The raw file date in the logs is the file-copy date, not necessarily the UCI download date.
-* AI assistance (Claude) was used and is declared in the notebook (E4).
+* AI assistance (Claude) was used and is declared in the notebook (E6, AI use log).

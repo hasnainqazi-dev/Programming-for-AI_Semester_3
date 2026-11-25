@@ -1,201 +1,201 @@
-CustomerID,cluster,rank_in_cluster,Recency,Frequency,Monetary
-13669,0,1,19,1,48.15
-13058,0,2,21,1,47.55
-15901,0,3,24,1,110.49
-13302,0,4,25,1,63.75
-17892,0,5,25,1,142.1
-12977,0,6,26,1,39.24
-17024,0,7,27,1,31.25
-18203,0,8,27,1,160.42
-16344,0,9,28,1,101.1
-16861,0,10,28,1,70.8
-14053,0,11,29,1,154.25
-15007,0,12,29,1,156.91
-17899,0,13,29,1,154.55
-17939,0,14,29,1,99.14
-16498,0,15,31,2,100.97
-17988,0,16,31,2,78.36
-16589,0,17,31,1,117.68
-12748,1,1,1,114,11966.66
-17841,1,2,1,68,18673.22
-16839,1,3,1,20,9880.23
-13018,1,4,1,16,4536.89
-16931,1,5,1,13,2742.02
-14092,1,6,1,9,2437.8
-17162,1,7,1,9,1463.66
-14472,1,8,1,7,1721.68
-16401,1,9,1,7,2455.42
-16255,1,10,1,6,1797.75
-16477,1,11,1,6,1999.26
-13089,1,12,3,63,35316.35
-14606,1,13,3,60,8332.67
-12971,1,14,3,56,7139.6
-12921,1,15,3,21,8264.1
-14735,1,16,3,21,3374.03
-13534,1,17,3,20,4033.33
-13102,1,18,3,19,4961.7
-12901,1,19,3,18,10859.47
-16684,1,20,3,18,33883.5
-16729,1,21,3,15,4597.6
-13004,1,22,3,11,3457.02
-16945,1,23,3,11,2402.47
-17790,1,24,3,11,1158.29
-13148,1,25,3,10,2766.01
-13178,1,26,3,8,4391.73
-12839,1,27,3,7,2353.37
-16775,1,28,3,7,1064.92
-14854,1,29,3,6,2281.83
-14191,1,30,3,5,1523.54
-15974,1,31,3,5,2547.13
-17491,1,32,3,5,1660.31
-17519,1,33,3,5,1488.0
-14407,1,34,3,4,1788.11
-15311,1,35,4,57,41714.47
-16029,1,36,4,38,33773.19
-15061,1,37,4,36,35661.7
-14527,1,38,4,35,4581.57
-13468,1,39,4,25,4027.06
-17949,1,40,4,25,41912.56
-18102,1,41,4,25,129551.31
-15189,1,42,4,24,8722.84
-17389,1,43,4,22,7845.8
-17450,1,44,4,18,69650.88
-13319,1,45,4,17,6550.87
-13098,1,46,4,15,11807.88
-16672,1,47,4,14,5586.54
-14560,1,48,4,11,1322.8
-15939,1,49,4,11,5595.85
-16843,1,50,4,11,7371.6
-17965,1,51,4,10,1887.73
-17975,1,52,4,10,3402.34
-18172,1,53,4,9,4309.88
-13871,1,54,4,7,3643.89
-14364,1,55,4,7,3366.25
-15023,1,56,4,7,4338.19
-16912,1,57,4,7,1538.58
-12853,1,58,4,6,1957.1
-13013,1,59,4,6,2933.13
-15518,1,60,4,6,1375.28
-17071,1,61,4,6,1402.42
-12830,1,62,4,4,5204.0
-13340,1,63,4,4,8272.3
-14307,1,64,4,4,2307.89
-17315,1,65,5,24,3478.19
-15078,1,66,5,18,5308.95
-17068,1,67,5,14,3068.55
-17243,1,68,5,14,3630.72
-14534,1,69,5,12,2745.9
-14680,1,70,5,12,21808.2
-15125,1,71,5,11,9794.6
-13458,1,72,5,9,7355.44
-18226,1,73,5,8,3584.23
-13999,1,74,5,7,2227.6
-14040,1,75,5,7,2097.11
-14088,1,76,5,6,24503.01
-15660,1,77,5,6,884.34
-13183,1,78,5,5,2183.02
-16609,1,79,5,5,2710.04
-16767,1,80,5,5,3661.7
-15159,1,81,6,17,7575.39
-13668,1,82,6,15,4469.86
-15358,1,83,6,14,4929.61
-15513,1,84,6,14,8705.91
-16133,1,85,6,14,7587.81
-15044,1,86,6,13,5152.68
-17238,1,87,6,11,1943.57
-16592,1,88,6,10,2214.33
-13090,1,89,6,8,4897.02
-15281,1,90,6,8,2191.78
-17920,1,91,6,8,2120.57
-13629,1,92,6,7,4897.36
-16019,1,93,6,7,2952.25
-16942,1,94,6,7,1439.44
-16818,1,95,6,6,1700.09
-17861,1,96,6,5,1299.49
-18094,1,97,6,5,2402.3
-17160,1,98,6,4,2243.13
-17596,1,99,6,4,1737.08
-16258,1,100,6,3,2986.26
-16422,1,101,7,35,25099.76
-16013,1,102,7,28,17565.56
-17675,1,103,7,18,11096.88
-16033,1,104,7,14,4547.17
-14796,1,105,7,12,5122.13
-14194,1,106,7,10,4527.65
-14367,1,107,7,10,5419.7
-13695,1,108,7,8,984.5
-15129,1,109,7,8,2100.73
-15144,1,110,7,8,2462.04
-17719,1,111,7,8,2897.54
-14344,1,112,7,7,772.63
-15218,1,113,7,6,3160.05
-15981,1,114,7,6,2458.2
-17364,1,115,7,6,2617.41
-16841,1,116,7,5,1561.06
-17593,2,1,14,3,2260.04
-15737,2,2,17,5,880.93
-14572,2,3,17,4,1474.09
-14676,2,4,17,4,1690.92
-14907,2,5,17,4,1931.82
-13381,2,6,17,3,1781.09
-15114,2,7,18,5,1162.87
-15987,2,8,18,5,790.58
-13012,2,9,18,4,1012.31
-14461,2,10,18,3,2102.67
-15187,2,11,18,3,1452.44
-17738,2,12,18,3,1571.49
-14409,2,13,19,4,1752.93
-15752,2,14,19,4,1282.78
-16225,2,15,19,4,953.64
-12935,2,16,19,3,1219.32
-15493,2,17,19,3,1286.95
-15530,2,18,19,3,1163.69
-13590,2,19,20,4,1116.38
-16409,2,20,20,3,1033.37
-16515,2,21,20,3,984.62
-18272,2,22,20,3,1734.2
-16156,2,23,21,5,1415.17
-13394,2,24,21,4,1236.59
-15812,2,25,21,4,1587.24
-17337,2,26,21,4,1979.61
-17164,2,27,21,3,1270.42
-17589,2,28,21,3,1843.07
-15265,2,29,21,2,1506.12
-17126,2,30,22,5,989.45
-16880,2,31,22,4,682.6
-17758,2,32,22,4,1433.25
-17787,2,33,22,4,1817.54
-14163,2,34,22,3,1659.39
-13862,2,35,24,5,1453.37
-14388,2,36,24,4,1499.96
-17663,2,37,24,4,1016.53
-14188,2,38,24,3,1090.36
-17042,2,39,24,3,673.1
-15157,2,40,24,2,1505.37
-16398,2,41,24,2,1705.8
-13752,2,42,25,5,982.13
-15241,2,43,25,5,1270.46
-16743,2,44,25,5,1494.16
-17007,2,45,25,5,575.44
-17069,2,46,25,5,1495.79
-13208,2,47,25,4,828.82
-15288,2,48,25,4,2006.36
-17651,2,49,25,4,1148.01
-13456,2,50,25,3,855.06
-13743,2,51,25,3,628.92
-14021,2,52,25,3,631.9
-14657,2,53,25,3,638.94
-14341,3,1,1,5,818.23
-16813,3,2,1,5,866.57
-12942,3,3,1,3,675.6
-13722,3,4,1,3,2375.41
-14414,3,5,1,3,821.98
-14456,3,6,1,3,633.69
-15453,3,7,1,3,479.36
-15532,3,8,1,3,1204.59
-15569,3,9,1,3,886.11
-15804,3,10,1,3,1644.43
-15819,3,11,1,3,1585.47
-16655,3,12,1,3,1867.19
-17388,3,13,1,3,953.03
-13217,3,14,1,2,481.96
+CustomerID,cluster,segment,rank_in_cluster,Recency,Frequency,Monetary,reason
+13669,0,Lapsed one-time,1,19,1,48.150000000000006,"Lapsed one-time segment (quota 17), rank 1: last bought 19 days ago, 1 orders, GBP 48"
+13058,0,Lapsed one-time,2,21,1,47.550000000000004,"Lapsed one-time segment (quota 17), rank 2: last bought 21 days ago, 1 orders, GBP 48"
+15901,0,Lapsed one-time,3,24,1,110.49,"Lapsed one-time segment (quota 17), rank 3: last bought 24 days ago, 1 orders, GBP 110"
+13302,0,Lapsed one-time,4,25,1,63.75,"Lapsed one-time segment (quota 17), rank 4: last bought 25 days ago, 1 orders, GBP 64"
+17892,0,Lapsed one-time,5,25,1,142.1,"Lapsed one-time segment (quota 17), rank 5: last bought 25 days ago, 1 orders, GBP 142"
+12977,0,Lapsed one-time,6,26,1,39.24,"Lapsed one-time segment (quota 17), rank 6: last bought 26 days ago, 1 orders, GBP 39"
+17024,0,Lapsed one-time,7,27,1,31.25,"Lapsed one-time segment (quota 17), rank 7: last bought 27 days ago, 1 orders, GBP 31"
+18203,0,Lapsed one-time,8,27,1,160.42000000000002,"Lapsed one-time segment (quota 17), rank 8: last bought 27 days ago, 1 orders, GBP 160"
+16344,0,Lapsed one-time,9,28,1,101.10000000000001,"Lapsed one-time segment (quota 17), rank 9: last bought 28 days ago, 1 orders, GBP 101"
+16861,0,Lapsed one-time,10,28,1,70.80000000000001,"Lapsed one-time segment (quota 17), rank 10: last bought 28 days ago, 1 orders, GBP 71"
+14053,0,Lapsed one-time,11,29,1,154.25,"Lapsed one-time segment (quota 17), rank 11: last bought 29 days ago, 1 orders, GBP 154"
+15007,0,Lapsed one-time,12,29,1,156.91,"Lapsed one-time segment (quota 17), rank 12: last bought 29 days ago, 1 orders, GBP 157"
+17899,0,Lapsed one-time,13,29,1,154.54999999999998,"Lapsed one-time segment (quota 17), rank 13: last bought 29 days ago, 1 orders, GBP 155"
+17939,0,Lapsed one-time,14,29,1,99.14,"Lapsed one-time segment (quota 17), rank 14: last bought 29 days ago, 1 orders, GBP 99"
+16498,0,Lapsed one-time,15,31,2,100.97,"Lapsed one-time segment (quota 17), rank 15: last bought 31 days ago, 2 orders, GBP 101"
+17988,0,Lapsed one-time,16,31,2,78.36,"Lapsed one-time segment (quota 17), rank 16: last bought 31 days ago, 2 orders, GBP 78"
+16589,0,Lapsed one-time,17,31,1,117.68,"Lapsed one-time segment (quota 17), rank 17: last bought 31 days ago, 1 orders, GBP 118"
+12748,1,High-value loyal,1,1,114,11966.66,"High-value loyal segment (quota 116), rank 1: last bought 1 days ago, 114 orders, GBP 11,967"
+17841,1,High-value loyal,2,1,68,18673.22,"High-value loyal segment (quota 116), rank 2: last bought 1 days ago, 68 orders, GBP 18,673"
+16839,1,High-value loyal,3,1,20,9880.23,"High-value loyal segment (quota 116), rank 3: last bought 1 days ago, 20 orders, GBP 9,880"
+13018,1,High-value loyal,4,1,16,4536.89,"High-value loyal segment (quota 116), rank 4: last bought 1 days ago, 16 orders, GBP 4,537"
+16931,1,High-value loyal,5,1,13,2742.02,"High-value loyal segment (quota 116), rank 5: last bought 1 days ago, 13 orders, GBP 2,742"
+14092,1,High-value loyal,6,1,9,2437.8,"High-value loyal segment (quota 116), rank 6: last bought 1 days ago, 9 orders, GBP 2,438"
+17162,1,High-value loyal,7,1,9,1463.66,"High-value loyal segment (quota 116), rank 7: last bought 1 days ago, 9 orders, GBP 1,464"
+14472,1,High-value loyal,8,1,7,1721.68,"High-value loyal segment (quota 116), rank 8: last bought 1 days ago, 7 orders, GBP 1,722"
+16401,1,High-value loyal,9,1,7,2455.42,"High-value loyal segment (quota 116), rank 9: last bought 1 days ago, 7 orders, GBP 2,455"
+16255,1,High-value loyal,10,1,6,1797.75,"High-value loyal segment (quota 116), rank 10: last bought 1 days ago, 6 orders, GBP 1,798"
+16477,1,High-value loyal,11,1,6,1999.26,"High-value loyal segment (quota 116), rank 11: last bought 1 days ago, 6 orders, GBP 1,999"
+13089,1,High-value loyal,12,3,63,35316.35,"High-value loyal segment (quota 116), rank 12: last bought 3 days ago, 63 orders, GBP 35,316"
+14606,1,High-value loyal,13,3,60,8332.67,"High-value loyal segment (quota 116), rank 13: last bought 3 days ago, 60 orders, GBP 8,333"
+12971,1,High-value loyal,14,3,56,7139.6,"High-value loyal segment (quota 116), rank 14: last bought 3 days ago, 56 orders, GBP 7,140"
+12921,1,High-value loyal,15,3,21,8264.1,"High-value loyal segment (quota 116), rank 15: last bought 3 days ago, 21 orders, GBP 8,264"
+14735,1,High-value loyal,16,3,21,3374.03,"High-value loyal segment (quota 116), rank 16: last bought 3 days ago, 21 orders, GBP 3,374"
+13534,1,High-value loyal,17,3,20,4033.33,"High-value loyal segment (quota 116), rank 17: last bought 3 days ago, 20 orders, GBP 4,033"
+13102,1,High-value loyal,18,3,19,4961.7,"High-value loyal segment (quota 116), rank 18: last bought 3 days ago, 19 orders, GBP 4,962"
+12901,1,High-value loyal,19,3,18,10859.47,"High-value loyal segment (quota 116), rank 19: last bought 3 days ago, 18 orders, GBP 10,859"
+16684,1,High-value loyal,20,3,18,33883.5,"High-value loyal segment (quota 116), rank 20: last bought 3 days ago, 18 orders, GBP 33,884"
+16729,1,High-value loyal,21,3,15,4597.6,"High-value loyal segment (quota 116), rank 21: last bought 3 days ago, 15 orders, GBP 4,598"
+13004,1,High-value loyal,22,3,11,3457.02,"High-value loyal segment (quota 116), rank 22: last bought 3 days ago, 11 orders, GBP 3,457"
+16945,1,High-value loyal,23,3,11,2402.4700000000003,"High-value loyal segment (quota 116), rank 23: last bought 3 days ago, 11 orders, GBP 2,402"
+17790,1,High-value loyal,24,3,11,1158.29,"High-value loyal segment (quota 116), rank 24: last bought 3 days ago, 11 orders, GBP 1,158"
+13148,1,High-value loyal,25,3,10,2766.01,"High-value loyal segment (quota 116), rank 25: last bought 3 days ago, 10 orders, GBP 2,766"
+13178,1,High-value loyal,26,3,8,4391.7300000000005,"High-value loyal segment (quota 116), rank 26: last bought 3 days ago, 8 orders, GBP 4,392"
+12839,1,High-value loyal,27,3,7,2353.37,"High-value loyal segment (quota 116), rank 27: last bought 3 days ago, 7 orders, GBP 2,353"
+16775,1,High-value loyal,28,3,7,1064.92,"High-value loyal segment (quota 116), rank 28: last bought 3 days ago, 7 orders, GBP 1,065"
+14854,1,High-value loyal,29,3,6,2281.83,"High-value loyal segment (quota 116), rank 29: last bought 3 days ago, 6 orders, GBP 2,282"
+14191,1,High-value loyal,30,3,5,1523.54,"High-value loyal segment (quota 116), rank 30: last bought 3 days ago, 5 orders, GBP 1,524"
+15974,1,High-value loyal,31,3,5,2547.13,"High-value loyal segment (quota 116), rank 31: last bought 3 days ago, 5 orders, GBP 2,547"
+17491,1,High-value loyal,32,3,5,1660.31,"High-value loyal segment (quota 116), rank 32: last bought 3 days ago, 5 orders, GBP 1,660"
+17519,1,High-value loyal,33,3,5,1488.0,"High-value loyal segment (quota 116), rank 33: last bought 3 days ago, 5 orders, GBP 1,488"
+14407,1,High-value loyal,34,3,4,1788.1100000000001,"High-value loyal segment (quota 116), rank 34: last bought 3 days ago, 4 orders, GBP 1,788"
+15311,1,High-value loyal,35,4,57,41714.47,"High-value loyal segment (quota 116), rank 35: last bought 4 days ago, 57 orders, GBP 41,714"
+16029,1,High-value loyal,36,4,38,33773.19,"High-value loyal segment (quota 116), rank 36: last bought 4 days ago, 38 orders, GBP 33,773"
+15061,1,High-value loyal,37,4,36,35661.7,"High-value loyal segment (quota 116), rank 37: last bought 4 days ago, 36 orders, GBP 35,662"
+14527,1,High-value loyal,38,4,35,4581.57,"High-value loyal segment (quota 116), rank 38: last bought 4 days ago, 35 orders, GBP 4,582"
+13468,1,High-value loyal,39,4,25,4027.06,"High-value loyal segment (quota 116), rank 39: last bought 4 days ago, 25 orders, GBP 4,027"
+17949,1,High-value loyal,40,4,25,41912.56,"High-value loyal segment (quota 116), rank 40: last bought 4 days ago, 25 orders, GBP 41,913"
+18102,1,High-value loyal,41,4,25,129551.31,"High-value loyal segment (quota 116), rank 41: last bought 4 days ago, 25 orders, GBP 129,551"
+15189,1,High-value loyal,42,4,24,8722.84,"High-value loyal segment (quota 116), rank 42: last bought 4 days ago, 24 orders, GBP 8,723"
+17389,1,High-value loyal,43,4,22,7845.8,"High-value loyal segment (quota 116), rank 43: last bought 4 days ago, 22 orders, GBP 7,846"
+17450,1,High-value loyal,44,4,18,69650.88,"High-value loyal segment (quota 116), rank 44: last bought 4 days ago, 18 orders, GBP 69,651"
+13319,1,High-value loyal,45,4,17,6550.87,"High-value loyal segment (quota 116), rank 45: last bought 4 days ago, 17 orders, GBP 6,551"
+13098,1,High-value loyal,46,4,15,11807.88,"High-value loyal segment (quota 116), rank 46: last bought 4 days ago, 15 orders, GBP 11,808"
+16672,1,High-value loyal,47,4,14,5586.54,"High-value loyal segment (quota 116), rank 47: last bought 4 days ago, 14 orders, GBP 5,587"
+14560,1,High-value loyal,48,4,11,1322.8,"High-value loyal segment (quota 116), rank 48: last bought 4 days ago, 11 orders, GBP 1,323"
+15939,1,High-value loyal,49,4,11,5595.85,"High-value loyal segment (quota 116), rank 49: last bought 4 days ago, 11 orders, GBP 5,596"
+16843,1,High-value loyal,50,4,11,7371.6,"High-value loyal segment (quota 116), rank 50: last bought 4 days ago, 11 orders, GBP 7,372"
+17965,1,High-value loyal,51,4,10,1887.73,"High-value loyal segment (quota 116), rank 51: last bought 4 days ago, 10 orders, GBP 1,888"
+17975,1,High-value loyal,52,4,10,3402.34,"High-value loyal segment (quota 116), rank 52: last bought 4 days ago, 10 orders, GBP 3,402"
+18172,1,High-value loyal,53,4,9,4309.88,"High-value loyal segment (quota 116), rank 53: last bought 4 days ago, 9 orders, GBP 4,310"
+13871,1,High-value loyal,54,4,7,3643.89,"High-value loyal segment (quota 116), rank 54: last bought 4 days ago, 7 orders, GBP 3,644"
+14364,1,High-value loyal,55,4,7,3366.25,"High-value loyal segment (quota 116), rank 55: last bought 4 days ago, 7 orders, GBP 3,366"
+15023,1,High-value loyal,56,4,7,4338.19,"High-value loyal segment (quota 116), rank 56: last bought 4 days ago, 7 orders, GBP 4,338"
+16912,1,High-value loyal,57,4,7,1538.58,"High-value loyal segment (quota 116), rank 57: last bought 4 days ago, 7 orders, GBP 1,539"
+12853,1,High-value loyal,58,4,6,1957.1000000000001,"High-value loyal segment (quota 116), rank 58: last bought 4 days ago, 6 orders, GBP 1,957"
+13013,1,High-value loyal,59,4,6,2933.13,"High-value loyal segment (quota 116), rank 59: last bought 4 days ago, 6 orders, GBP 2,933"
+15518,1,High-value loyal,60,4,6,1375.28,"High-value loyal segment (quota 116), rank 60: last bought 4 days ago, 6 orders, GBP 1,375"
+17071,1,High-value loyal,61,4,6,1402.42,"High-value loyal segment (quota 116), rank 61: last bought 4 days ago, 6 orders, GBP 1,402"
+12830,1,High-value loyal,62,4,4,5204.0,"High-value loyal segment (quota 116), rank 62: last bought 4 days ago, 4 orders, GBP 5,204"
+13340,1,High-value loyal,63,4,4,8272.3,"High-value loyal segment (quota 116), rank 63: last bought 4 days ago, 4 orders, GBP 8,272"
+14307,1,High-value loyal,64,4,4,2307.89,"High-value loyal segment (quota 116), rank 64: last bought 4 days ago, 4 orders, GBP 2,308"
+17315,1,High-value loyal,65,5,24,3478.19,"High-value loyal segment (quota 116), rank 65: last bought 5 days ago, 24 orders, GBP 3,478"
+15078,1,High-value loyal,66,5,18,5308.95,"High-value loyal segment (quota 116), rank 66: last bought 5 days ago, 18 orders, GBP 5,309"
+17068,1,High-value loyal,67,5,14,3068.55,"High-value loyal segment (quota 116), rank 67: last bought 5 days ago, 14 orders, GBP 3,069"
+17243,1,High-value loyal,68,5,14,3630.7200000000003,"High-value loyal segment (quota 116), rank 68: last bought 5 days ago, 14 orders, GBP 3,631"
+14534,1,High-value loyal,69,5,12,2745.9,"High-value loyal segment (quota 116), rank 69: last bought 5 days ago, 12 orders, GBP 2,746"
+14680,1,High-value loyal,70,5,12,21808.2,"High-value loyal segment (quota 116), rank 70: last bought 5 days ago, 12 orders, GBP 21,808"
+15125,1,High-value loyal,71,5,11,9794.6,"High-value loyal segment (quota 116), rank 71: last bought 5 days ago, 11 orders, GBP 9,795"
+13458,1,High-value loyal,72,5,9,7355.44,"High-value loyal segment (quota 116), rank 72: last bought 5 days ago, 9 orders, GBP 7,355"
+18226,1,High-value loyal,73,5,8,3584.23,"High-value loyal segment (quota 116), rank 73: last bought 5 days ago, 8 orders, GBP 3,584"
+13999,1,High-value loyal,74,5,7,2227.6,"High-value loyal segment (quota 116), rank 74: last bought 5 days ago, 7 orders, GBP 2,228"
+14040,1,High-value loyal,75,5,7,2097.11,"High-value loyal segment (quota 116), rank 75: last bought 5 days ago, 7 orders, GBP 2,097"
+14088,1,High-value loyal,76,5,6,24503.01,"High-value loyal segment (quota 116), rank 76: last bought 5 days ago, 6 orders, GBP 24,503"
+15660,1,High-value loyal,77,5,6,884.34,"High-value loyal segment (quota 116), rank 77: last bought 5 days ago, 6 orders, GBP 884"
+13183,1,High-value loyal,78,5,5,2183.02,"High-value loyal segment (quota 116), rank 78: last bought 5 days ago, 5 orders, GBP 2,183"
+16609,1,High-value loyal,79,5,5,2710.04,"High-value loyal segment (quota 116), rank 79: last bought 5 days ago, 5 orders, GBP 2,710"
+16767,1,High-value loyal,80,5,5,3661.7,"High-value loyal segment (quota 116), rank 80: last bought 5 days ago, 5 orders, GBP 3,662"
+15159,1,High-value loyal,81,6,17,7575.39,"High-value loyal segment (quota 116), rank 81: last bought 6 days ago, 17 orders, GBP 7,575"
+13668,1,High-value loyal,82,6,15,4469.86,"High-value loyal segment (quota 116), rank 82: last bought 6 days ago, 15 orders, GBP 4,470"
+15358,1,High-value loyal,83,6,14,4929.61,"High-value loyal segment (quota 116), rank 83: last bought 6 days ago, 14 orders, GBP 4,930"
+15513,1,High-value loyal,84,6,14,8705.91,"High-value loyal segment (quota 116), rank 84: last bought 6 days ago, 14 orders, GBP 8,706"
+16133,1,High-value loyal,85,6,14,7587.81,"High-value loyal segment (quota 116), rank 85: last bought 6 days ago, 14 orders, GBP 7,588"
+15044,1,High-value loyal,86,6,13,5152.68,"High-value loyal segment (quota 116), rank 86: last bought 6 days ago, 13 orders, GBP 5,153"
+17238,1,High-value loyal,87,6,11,1943.57,"High-value loyal segment (quota 116), rank 87: last bought 6 days ago, 11 orders, GBP 1,944"
+16592,1,High-value loyal,88,6,10,2214.33,"High-value loyal segment (quota 116), rank 88: last bought 6 days ago, 10 orders, GBP 2,214"
+13090,1,High-value loyal,89,6,8,4897.0199999999995,"High-value loyal segment (quota 116), rank 89: last bought 6 days ago, 8 orders, GBP 4,897"
+15281,1,High-value loyal,90,6,8,2191.78,"High-value loyal segment (quota 116), rank 90: last bought 6 days ago, 8 orders, GBP 2,192"
+17920,1,High-value loyal,91,6,8,2120.57,"High-value loyal segment (quota 116), rank 91: last bought 6 days ago, 8 orders, GBP 2,121"
+13629,1,High-value loyal,92,6,7,4897.36,"High-value loyal segment (quota 116), rank 92: last bought 6 days ago, 7 orders, GBP 4,897"
+16019,1,High-value loyal,93,6,7,2952.25,"High-value loyal segment (quota 116), rank 93: last bought 6 days ago, 7 orders, GBP 2,952"
+16942,1,High-value loyal,94,6,7,1439.44,"High-value loyal segment (quota 116), rank 94: last bought 6 days ago, 7 orders, GBP 1,439"
+16818,1,High-value loyal,95,6,6,1700.09,"High-value loyal segment (quota 116), rank 95: last bought 6 days ago, 6 orders, GBP 1,700"
+17861,1,High-value loyal,96,6,5,1299.49,"High-value loyal segment (quota 116), rank 96: last bought 6 days ago, 5 orders, GBP 1,299"
+18094,1,High-value loyal,97,6,5,2402.3,"High-value loyal segment (quota 116), rank 97: last bought 6 days ago, 5 orders, GBP 2,402"
+17160,1,High-value loyal,98,6,4,2243.13,"High-value loyal segment (quota 116), rank 98: last bought 6 days ago, 4 orders, GBP 2,243"
+17596,1,High-value loyal,99,6,4,1737.08,"High-value loyal segment (quota 116), rank 99: last bought 6 days ago, 4 orders, GBP 1,737"
+16258,1,High-value loyal,100,6,3,2986.26,"High-value loyal segment (quota 116), rank 100: last bought 6 days ago, 3 orders, GBP 2,986"
+16422,1,High-value loyal,101,7,35,25099.760000000002,"High-value loyal segment (quota 116), rank 101: last bought 7 days ago, 35 orders, GBP 25,100"
+16013,1,High-value loyal,102,7,28,17565.56,"High-value loyal segment (quota 116), rank 102: last bought 7 days ago, 28 orders, GBP 17,566"
+17675,1,High-value loyal,103,7,18,11096.880000000001,"High-value loyal segment (quota 116), rank 103: last bought 7 days ago, 18 orders, GBP 11,097"
+16033,1,High-value loyal,104,7,14,4547.17,"High-value loyal segment (quota 116), rank 104: last bought 7 days ago, 14 orders, GBP 4,547"
+14796,1,High-value loyal,105,7,12,5122.13,"High-value loyal segment (quota 116), rank 105: last bought 7 days ago, 12 orders, GBP 5,122"
+14194,1,High-value loyal,106,7,10,4527.65,"High-value loyal segment (quota 116), rank 106: last bought 7 days ago, 10 orders, GBP 4,528"
+14367,1,High-value loyal,107,7,10,5419.7,"High-value loyal segment (quota 116), rank 107: last bought 7 days ago, 10 orders, GBP 5,420"
+13695,1,High-value loyal,108,7,8,984.5,"High-value loyal segment (quota 116), rank 108: last bought 7 days ago, 8 orders, GBP 984"
+15129,1,High-value loyal,109,7,8,2100.73,"High-value loyal segment (quota 116), rank 109: last bought 7 days ago, 8 orders, GBP 2,101"
+15144,1,High-value loyal,110,7,8,2462.04,"High-value loyal segment (quota 116), rank 110: last bought 7 days ago, 8 orders, GBP 2,462"
+17719,1,High-value loyal,111,7,8,2897.54,"High-value loyal segment (quota 116), rank 111: last bought 7 days ago, 8 orders, GBP 2,898"
+14344,1,High-value loyal,112,7,7,772.63,"High-value loyal segment (quota 116), rank 112: last bought 7 days ago, 7 orders, GBP 773"
+15218,1,High-value loyal,113,7,6,3160.05,"High-value loyal segment (quota 116), rank 113: last bought 7 days ago, 6 orders, GBP 3,160"
+15981,1,High-value loyal,114,7,6,2458.2,"High-value loyal segment (quota 116), rank 114: last bought 7 days ago, 6 orders, GBP 2,458"
+17364,1,High-value loyal,115,7,6,2617.41,"High-value loyal segment (quota 116), rank 115: last bought 7 days ago, 6 orders, GBP 2,617"
+16841,1,High-value loyal,116,7,5,1561.06,"High-value loyal segment (quota 116), rank 116: last bought 7 days ago, 5 orders, GBP 1,561"
+17593,2,Mid-value regular,1,14,3,2260.04,"Mid-value regular segment (quota 53), rank 1: last bought 14 days ago, 3 orders, GBP 2,260"
+15737,2,Mid-value regular,2,17,5,880.9300000000001,"Mid-value regular segment (quota 53), rank 2: last bought 17 days ago, 5 orders, GBP 881"
+14572,2,Mid-value regular,3,17,4,1474.09,"Mid-value regular segment (quota 53), rank 3: last bought 17 days ago, 4 orders, GBP 1,474"
+14676,2,Mid-value regular,4,17,4,1690.92,"Mid-value regular segment (quota 53), rank 4: last bought 17 days ago, 4 orders, GBP 1,691"
+14907,2,Mid-value regular,5,17,4,1931.82,"Mid-value regular segment (quota 53), rank 5: last bought 17 days ago, 4 orders, GBP 1,932"
+13381,2,Mid-value regular,6,17,3,1781.09,"Mid-value regular segment (quota 53), rank 6: last bought 17 days ago, 3 orders, GBP 1,781"
+15114,2,Mid-value regular,7,18,5,1162.87,"Mid-value regular segment (quota 53), rank 7: last bought 18 days ago, 5 orders, GBP 1,163"
+15987,2,Mid-value regular,8,18,5,790.58,"Mid-value regular segment (quota 53), rank 8: last bought 18 days ago, 5 orders, GBP 791"
+13012,2,Mid-value regular,9,18,4,1012.3100000000001,"Mid-value regular segment (quota 53), rank 9: last bought 18 days ago, 4 orders, GBP 1,012"
+14461,2,Mid-value regular,10,18,3,2102.67,"Mid-value regular segment (quota 53), rank 10: last bought 18 days ago, 3 orders, GBP 2,103"
+15187,2,Mid-value regular,11,18,3,1452.44,"Mid-value regular segment (quota 53), rank 11: last bought 18 days ago, 3 orders, GBP 1,452"
+17738,2,Mid-value regular,12,18,3,1571.49,"Mid-value regular segment (quota 53), rank 12: last bought 18 days ago, 3 orders, GBP 1,571"
+14409,2,Mid-value regular,13,19,4,1752.93,"Mid-value regular segment (quota 53), rank 13: last bought 19 days ago, 4 orders, GBP 1,753"
+15752,2,Mid-value regular,14,19,4,1282.78,"Mid-value regular segment (quota 53), rank 14: last bought 19 days ago, 4 orders, GBP 1,283"
+16225,2,Mid-value regular,15,19,4,953.64,"Mid-value regular segment (quota 53), rank 15: last bought 19 days ago, 4 orders, GBP 954"
+12935,2,Mid-value regular,16,19,3,1219.32,"Mid-value regular segment (quota 53), rank 16: last bought 19 days ago, 3 orders, GBP 1,219"
+15493,2,Mid-value regular,17,19,3,1286.95,"Mid-value regular segment (quota 53), rank 17: last bought 19 days ago, 3 orders, GBP 1,287"
+15530,2,Mid-value regular,18,19,3,1163.69,"Mid-value regular segment (quota 53), rank 18: last bought 19 days ago, 3 orders, GBP 1,164"
+13590,2,Mid-value regular,19,20,4,1116.38,"Mid-value regular segment (quota 53), rank 19: last bought 20 days ago, 4 orders, GBP 1,116"
+16409,2,Mid-value regular,20,20,3,1033.3700000000001,"Mid-value regular segment (quota 53), rank 20: last bought 20 days ago, 3 orders, GBP 1,033"
+16515,2,Mid-value regular,21,20,3,984.62,"Mid-value regular segment (quota 53), rank 21: last bought 20 days ago, 3 orders, GBP 985"
+18272,2,Mid-value regular,22,20,3,1734.2,"Mid-value regular segment (quota 53), rank 22: last bought 20 days ago, 3 orders, GBP 1,734"
+16156,2,Mid-value regular,23,21,5,1415.17,"Mid-value regular segment (quota 53), rank 23: last bought 21 days ago, 5 orders, GBP 1,415"
+13394,2,Mid-value regular,24,21,4,1236.5900000000001,"Mid-value regular segment (quota 53), rank 24: last bought 21 days ago, 4 orders, GBP 1,237"
+15812,2,Mid-value regular,25,21,4,1587.24,"Mid-value regular segment (quota 53), rank 25: last bought 21 days ago, 4 orders, GBP 1,587"
+17337,2,Mid-value regular,26,21,4,1979.61,"Mid-value regular segment (quota 53), rank 26: last bought 21 days ago, 4 orders, GBP 1,980"
+17164,2,Mid-value regular,27,21,3,1270.42,"Mid-value regular segment (quota 53), rank 27: last bought 21 days ago, 3 orders, GBP 1,270"
+17589,2,Mid-value regular,28,21,3,1843.07,"Mid-value regular segment (quota 53), rank 28: last bought 21 days ago, 3 orders, GBP 1,843"
+15265,2,Mid-value regular,29,21,2,1506.1200000000001,"Mid-value regular segment (quota 53), rank 29: last bought 21 days ago, 2 orders, GBP 1,506"
+17126,2,Mid-value regular,30,22,5,989.45,"Mid-value regular segment (quota 53), rank 30: last bought 22 days ago, 5 orders, GBP 989"
+16880,2,Mid-value regular,31,22,4,682.6,"Mid-value regular segment (quota 53), rank 31: last bought 22 days ago, 4 orders, GBP 683"
+17758,2,Mid-value regular,32,22,4,1433.25,"Mid-value regular segment (quota 53), rank 32: last bought 22 days ago, 4 orders, GBP 1,433"
+17787,2,Mid-value regular,33,22,4,1817.54,"Mid-value regular segment (quota 53), rank 33: last bought 22 days ago, 4 orders, GBP 1,818"
+14163,2,Mid-value regular,34,22,3,1659.39,"Mid-value regular segment (quota 53), rank 34: last bought 22 days ago, 3 orders, GBP 1,659"
+13862,2,Mid-value regular,35,24,5,1453.3700000000001,"Mid-value regular segment (quota 53), rank 35: last bought 24 days ago, 5 orders, GBP 1,453"
+14388,2,Mid-value regular,36,24,4,1499.96,"Mid-value regular segment (quota 53), rank 36: last bought 24 days ago, 4 orders, GBP 1,500"
+17663,2,Mid-value regular,37,24,4,1016.53,"Mid-value regular segment (quota 53), rank 37: last bought 24 days ago, 4 orders, GBP 1,017"
+14188,2,Mid-value regular,38,24,3,1090.3600000000001,"Mid-value regular segment (quota 53), rank 38: last bought 24 days ago, 3 orders, GBP 1,090"
+17042,2,Mid-value regular,39,24,3,673.1,"Mid-value regular segment (quota 53), rank 39: last bought 24 days ago, 3 orders, GBP 673"
+15157,2,Mid-value regular,40,24,2,1505.37,"Mid-value regular segment (quota 53), rank 40: last bought 24 days ago, 2 orders, GBP 1,505"
+16398,2,Mid-value regular,41,24,2,1705.8,"Mid-value regular segment (quota 53), rank 41: last bought 24 days ago, 2 orders, GBP 1,706"
+13752,2,Mid-value regular,42,25,5,982.13,"Mid-value regular segment (quota 53), rank 42: last bought 25 days ago, 5 orders, GBP 982"
+15241,2,Mid-value regular,43,25,5,1270.46,"Mid-value regular segment (quota 53), rank 43: last bought 25 days ago, 5 orders, GBP 1,270"
+16743,2,Mid-value regular,44,25,5,1494.16,"Mid-value regular segment (quota 53), rank 44: last bought 25 days ago, 5 orders, GBP 1,494"
+17007,2,Mid-value regular,45,25,5,575.44,"Mid-value regular segment (quota 53), rank 45: last bought 25 days ago, 5 orders, GBP 575"
+17069,2,Mid-value regular,46,25,5,1495.79,"Mid-value regular segment (quota 53), rank 46: last bought 25 days ago, 5 orders, GBP 1,496"
+13208,2,Mid-value regular,47,25,4,828.82,"Mid-value regular segment (quota 53), rank 47: last bought 25 days ago, 4 orders, GBP 829"
+15288,2,Mid-value regular,48,25,4,2006.3600000000001,"Mid-value regular segment (quota 53), rank 48: last bought 25 days ago, 4 orders, GBP 2,006"
+17651,2,Mid-value regular,49,25,4,1148.01,"Mid-value regular segment (quota 53), rank 49: last bought 25 days ago, 4 orders, GBP 1,148"
+13456,2,Mid-value regular,50,25,3,855.0600000000001,"Mid-value regular segment (quota 53), rank 50: last bought 25 days ago, 3 orders, GBP 855"
+13743,2,Mid-value regular,51,25,3,628.92,"Mid-value regular segment (quota 53), rank 51: last bought 25 days ago, 3 orders, GBP 629"
+14021,2,Mid-value regular,52,25,3,631.9,"Mid-value regular segment (quota 53), rank 52: last bought 25 days ago, 3 orders, GBP 632"
+14657,2,Mid-value regular,53,25,3,638.94,"Mid-value regular segment (quota 53), rank 53: last bought 25 days ago, 3 orders, GBP 639"
+14341,3,Recent low-spend,1,1,5,818.23,"Recent low-spend segment (quota 14), rank 1: last bought 1 days ago, 5 orders, GBP 818"
+16813,3,Recent low-spend,2,1,5,866.57,"Recent low-spend segment (quota 14), rank 2: last bought 1 days ago, 5 orders, GBP 867"
+12942,3,Recent low-spend,3,1,3,675.6,"Recent low-spend segment (quota 14), rank 3: last bought 1 days ago, 3 orders, GBP 676"
+13722,3,Recent low-spend,4,1,3,2375.41,"Recent low-spend segment (quota 14), rank 4: last bought 1 days ago, 3 orders, GBP 2,375"
+14414,3,Recent low-spend,5,1,3,821.98,"Recent low-spend segment (quota 14), rank 5: last bought 1 days ago, 3 orders, GBP 822"
+14456,3,Recent low-spend,6,1,3,633.69,"Recent low-spend segment (quota 14), rank 6: last bought 1 days ago, 3 orders, GBP 634"
+15453,3,Recent low-spend,7,1,3,479.36,"Recent low-spend segment (quota 14), rank 7: last bought 1 days ago, 3 orders, GBP 479"
+15532,3,Recent low-spend,8,1,3,1204.59,"Recent low-spend segment (quota 14), rank 8: last bought 1 days ago, 3 orders, GBP 1,205"
+15569,3,Recent low-spend,9,1,3,886.1099999999999,"Recent low-spend segment (quota 14), rank 9: last bought 1 days ago, 3 orders, GBP 886"
+15804,3,Recent low-spend,10,1,3,1644.43,"Recent low-spend segment (quota 14), rank 10: last bought 1 days ago, 3 orders, GBP 1,644"
+15819,3,Recent low-spend,11,1,3,1585.47,"Recent low-spend segment (quota 14), rank 11: last bought 1 days ago, 3 orders, GBP 1,585"
+16655,3,Recent low-spend,12,1,3,1867.19,"Recent low-spend segment (quota 14), rank 12: last bought 1 days ago, 3 orders, GBP 1,867"
+17388,3,Recent low-spend,13,1,3,953.0300000000001,"Recent low-spend segment (quota 14), rank 13: last bought 1 days ago, 3 orders, GBP 953"
+13217,3,Recent low-spend,14,1,2,481.96000000000004,"Recent low-spend segment (quota 14), rank 14: last bought 1 days ago, 2 orders, GBP 482"

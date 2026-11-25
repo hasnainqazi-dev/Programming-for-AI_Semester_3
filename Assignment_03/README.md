@@ -48,4 +48,3 @@ Seed 42 everywhere; results are repeatable. Raw file SHA256: `43465a06f2ccf7c8b5
 * **Selection record:** `reports/selection_record.md` freezes the settings before the September evaluation. Commit it to git before the final assessment.
 * Recency uses calendar dates (a timestamp `.dt.days` would be off by one).
 * The raw file date in the logs is the file-copy date, not necessarily the UCI download date.
-* AI assistance (Claude) was used and is declared in the notebook (E6, AI use log).

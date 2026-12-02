@@ -11,7 +11,7 @@ try:
     print("\nStudent Report")
     print(report)
 
-    save_report("student_report.txt", report)
+    save_report("D:\\University\\Riphah University\\3rd Semester\\Programming for AI\\Programming for AI LAB\\LAB 1\\Programming-for-AI-2026\\Week03\\reports\\student_report.txt", report)
 
     print("\nReport saved to student_report.txt")
 

@@ -1,0 +1,4 @@
+Student Name: Hasnain Qazi
+Marks: [90.0, 85.0, 89.0, 95.0]
+Average: 89.75
+Grade: A
